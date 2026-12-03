@@ -31,4 +31,4 @@ The views are linked, so filtering one (for example a single zip code) updates t
 
 ---
 
-**Namrata Datta** · Data Analyst, Auckland · [Portfolio](https://namratadatta04.github.io/namratadatta/) · [LinkedIn](https://www.linkedin.com/in/namrata-datta-9503431b4/) · [All projects](https://github.com/NamrataDatta04)
+**Namrata Datta** · Data Analyst, Auckland · [Portfolio](https://namratadatta04.github.io/) · [LinkedIn](https://www.linkedin.com/in/namrata-datta-9503431b4/) · [All projects](https://github.com/NamrataDatta04)
