@@ -1,5 +1,7 @@
 # Airbnb Pricing Breakdown · Tableau
 
+> **Upgraded version (v2).** A refreshed edition of my earlier project, with clearer documentation, a business-focused write-up and tidied files.
+
 **An interactive Tableau dashboard that explains what drives Airbnb nightly prices: location (zip code), season (month) and property size (bedrooms).**
 
 ![Tableau](https://img.shields.io/badge/Tableau-dashboard-E97627) ![Data](https://img.shields.io/badge/data-Inside_Airbnb_listings-555)
